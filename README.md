@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **lgs/lgs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# ✨ From infrastructure to intelligence 
+
+Independent AI Systems Engineer · Indie Hacker · Bootstrapped Builder
+
+Previously at Vodafone, working across cloud infrastructure, Kubernetes, platform engineering and distributed systems.
+
+Now building **GPTvertigo**, an independent lab exploring the intersection of AI systems, emerging technologies and one-person entrepreneurship.
+
+### 🌱 Current explorations
+
+- Agentic systems and harness engineering
+- Composable workers and event-driven architectures
+- AI research discovery and technology intelligence
+- Agent evaluation, reliability and change assurance
+- Open-source tools for independent builders
+
+### 🔭 Current experiments
+
+- **Research Radar** — discovering and ranking emerging AI research.
+- **FounderOps** — AI-assisted opportunity discovery and business experimentation.
+- **ChangeOps** — maintaining and evolving agentic technology stacks.
+
+### 💬 Philosophy
+
+Explore → Build → Evaluate → Validate → Compound
+
+Building in public. Learning through evidence. Bootstrapping by design.
