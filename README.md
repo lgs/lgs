@@ -11,6 +11,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- 🛠️ Tech & Tools: ...
+- 📫 How to Reach Me: ...
+- 🚀 ...
 -->
 
 # ✨ From infrastructure to intelligence 
@@ -21,7 +24,7 @@ Previously at Vodafone, working across cloud infrastructure, Kubernetes, platfor
 
 Now building **GPTvertigo**, an independent lab exploring the intersection of AI systems, emerging technologies and one-person entrepreneurship.
 
-### 🌱 Current explorations
+### 🔭 Current explorations
 
 - Agentic systems and harness engineering
 - Composable workers and event-driven architectures
@@ -29,7 +32,7 @@ Now building **GPTvertigo**, an independent lab exploring the intersection of AI
 - Agent evaluation, reliability and change assurance
 - Open-source tools for independent builders
 
-### 🔭 Current experiments
+### 🚀 Current experiments
 
 - **Research Radar** — discovering and ranking emerging AI research.
 - **FounderOps** — AI-assisted opportunity discovery and business experimentation.
