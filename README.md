@@ -22,7 +22,7 @@ Independent AI Systems Engineer · Indie Hacker · Bootstrapped Builder
 
 Previously at Vodafone, working across cloud infrastructure, Kubernetes, platform engineering and distributed systems.
 
-Now building **GPTvertigo**, an independent lab exploring the intersection of AI systems, emerging technologies and one-person entrepreneurship.
+Now building **[GPTvertigo](https://gptvertigo.com/)**, an independent lab exploring the intersection of AI systems, emerging technologies and one-person entrepreneurship.
 
 ### 🔭 Current explorations
 
