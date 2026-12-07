@@ -43,3 +43,5 @@ Now building **[GPTvertigo](https://gptvertigo.com/)**, an independent lab explo
 Explore → Build → Evaluate → Validate → Compound
 
 Building in public. Learning through evidence. Bootstrapping by design.
+
+[![lgs on GitRanks: followers rank #38,159 · top 2%](https://gitranks.com/badge/user/lgs/rank.svg?by=followers)](https://gitranks.com/profile/lgs)
